@@ -165,22 +165,89 @@ var typed = new Typed(".input",{
 
 <div class="mini-section" id="services">
     <h2 class="subtitle">Services</h2>
-        <div class="card-container">
-            <div class="card">
-                <div class="card-icon"><i class="fa-solid fa-paintbrush"></i></div>
-                <div class="c-title">Ui/Ux</div>
+
+    <!-- carusel services -->
+    <div class="serv-carrusel">
+        <input type="radio" name="services" id="serv-1" class="serv-radio" checked>
+        <input type="radio" name="services" id="serv-2" class="serv-radio">
+        <input type="radio" name="services" id="serv-3" class="serv-radio">
+
+        <div class="serv-cuerpo">
+            <div class="serv-flechas">
+                <label for="serv-3" class="serv-flecha serv-desde-1">&#8249;</label>
+                <label for="serv-1" class="serv-flecha serv-desde-2">&#8249;</label>
+                <label for="serv-2" class="serv-flecha serv-desde-3">&#8249;</label>
             </div>
-  
-            <div class="card">
-                <div class="card-icon"><i class="fa-solid fa-code"></i></div>
-                <div class="c-title">Front-end </div>
+
+            <div class="serv-ventana">
+                <div class="serv-pista">
+                <div class="serv-page">
+                    <div class="serv-card">
+                        <div class="card-icon"><i class="fa-solid fa-paintbrush"></i></div>
+                        <div class="c-title">UI / UX</div>
+                        <p class="serv-text">Maquettes et prototypes clairs sur Figma.</p>
+                    </div>
+                    <div class="serv-card">
+                        <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+                        <div class="c-title">Front-end</div>
+                        <p class="serv-text">Intégration HTML, CSS et JavaScript.</p>
+                    </div>
+                    <div class="serv-card">
+                        <div class="card-icon"><i class="fa-solid fa-database"></i></div>
+                        <div class="c-title">Back-end</div>
+                        <p class="serv-text">Logique serveur et bases de données.</p>
+                    </div>
+                </div>
+                <div class="serv-page">
+                    <div class="serv-card">
+                        <div class="card-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+                        <div class="c-title">Responsive</div>
+                        <p class="serv-text">Des sites adaptés au mobile et à la tablette.</p>
+                    </div>
+                    <div class="serv-card">
+                        <div class="card-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+                        <div class="c-title">Figma → Code</div>
+                        <p class="serv-text">Je transforme vos maquettes en pages web.</p>
+                    </div>
+                    <div class="serv-card">
+                        <div class="card-icon"><i class="fa-solid fa-plug"></i></div>
+                        <div class="c-title">API REST</div>
+                        <p class="serv-text">Création et connexion d'API.</p>
+                    </div>
+                </div>
+                <div class="serv-page">
+                    <div class="serv-card">
+                        <div class="card-icon"><i class="fa-solid fa-rocket"></i></div>
+                        <div class="c-title">Landing pages</div>
+                        <p class="serv-text">Pages de présentation pour vos produits.</p>
+                    </div>
+                    <div class="serv-card">
+                        <div class="card-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                        <div class="c-title">SEO de base</div>
+                        <p class="serv-text">Structure et balises pour être bien référencé.</p>
+                    </div>
+                    <div class="serv-card">
+                        <div class="card-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                        <div class="c-title">Maintenance</div>
+                        <p class="serv-text">Mises à jour et corrections de votre site.</p>
+                    </div>
+                </div>
+                </div>
             </div>
-  
-            <div class="card">
-                <div class="card-icon"><i class="fa-solid fa-database"></i></div>
-                <div class="c-title">Back-end</div>
+
+            <div class="serv-flechas">
+                <label for="serv-2" class="serv-flecha serv-desde-1">&#8250;</label>
+                <label for="serv-3" class="serv-flecha serv-desde-2">&#8250;</label>
+                <label for="serv-1" class="serv-flecha serv-desde-3">&#8250;</label>
             </div>
         </div>
+
+        <div class="serv-puntos">
+            <label for="serv-1" class="serv-punto serv-punto-1"></label>
+            <label for="serv-2" class="serv-punto serv-punto-2"></label>
+            <label for="serv-3" class="serv-punto serv-punto-3"></label>
+        </div>
+    </div>
 </div>
 
 

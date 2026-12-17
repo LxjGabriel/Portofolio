@@ -283,6 +283,140 @@ nav ul li a:hover::after{
 
 
 
+/* -----------------------carusel services------------------------------------- */
+.mini-section#services {
+    height: auto;
+    padding-bottom: 60px;
+}
+
+.serv-radio {
+    display: none;
+}
+
+.serv-cuerpo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    max-width: 1200px;
+    margin: 40px auto 0;
+    padding: 0 20px;
+}
+
+.serv-ventana {
+    flex: 1;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+.serv-pista {
+    display: flex;
+    transition: transform 0.6s;
+}
+
+.serv-page {
+    flex: 0 0 100%;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.serv-card {
+    flex-shrink: 0;
+    width: 280px;
+    padding: 30px 20px;
+    background-color: #1d1d1d;
+    box-shadow: 0 0 10px #46219a;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.serv-card:hover {
+    transform: translateY(-8px);
+}
+
+.serv-text {
+    margin-top: 10px;
+    font-size: 15px;
+    color: #ababab;
+}
+
+#serv-2:checked ~ .serv-cuerpo .serv-pista { transform: translateX(-100%); }
+#serv-3:checked ~ .serv-cuerpo .serv-pista { transform: translateX(-200%); }
+
+.serv-flechas {
+    width: 44px;
+}
+
+.serv-flecha {
+    display: none;
+    width: 44px;
+    height: 44px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 30px;
+    color: #fff;
+    background-color: #352955;
+    cursor: pointer;
+    transition: .4s;
+}
+
+.serv-flecha:hover {
+    background-color: #46219a;
+}
+
+#serv-1:checked ~ .serv-cuerpo .serv-desde-1,
+#serv-2:checked ~ .serv-cuerpo .serv-desde-2,
+#serv-3:checked ~ .serv-cuerpo .serv-desde-3 {
+    display: flex;
+}
+
+.serv-puntos {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.serv-punto {
+    width: 8px;
+    height: 8px;
+    border-radius: 8px;
+    background-color: #555;
+    cursor: pointer;
+}
+
+#serv-1:checked ~ .serv-puntos .serv-punto-1,
+#serv-2:checked ~ .serv-puntos .serv-punto-2,
+#serv-3:checked ~ .serv-puntos .serv-punto-3 {
+    width: 22px;
+    background-color: #46219a;
+}
+
+@media (max-width: 991px) {
+    .serv-flechas,
+    .serv-puntos {
+        display: none;
+    }
+
+    .serv-ventana {
+        overflow-x: auto;
+    }
+
+    .serv-pista {
+        gap: 20px;
+        transform: none !important;
+    }
+
+    .serv-page {
+        display: contents;
+    }
+
+    .serv-card {
+        width: 240px;
+    }
+}
+
 /* -----------------PORTFOLIO---------------------- */
 
 .big-section .subtitle{
